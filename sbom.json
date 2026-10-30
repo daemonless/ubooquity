@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-23T08:32:17Z",
+  "generated": "2026-10-30T22:54:34Z",
   "image": "ubooquity",
   "tags": {
     "latest-amd64": {
       "app_version": "3.1.0",
       "arch": "amd64",
-      "generated": "2026-10-23T08:20:14Z",
+      "generated": "2026-10-30T22:53:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -259,14 +259,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.0,1"
+            "version": "1.2.1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
