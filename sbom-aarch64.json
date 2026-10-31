@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-23T10:39:22Z",
+  "generated": "2026-10-31T00:31:03Z",
   "image": "ubooquity",
   "tags": {
     "latest-aarch64": {
       "app_version": "3.1.0",
       "arch": "aarch64",
-      "generated": "2026-10-23T10:38:44Z",
+      "generated": "2026-10-31T00:30:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
