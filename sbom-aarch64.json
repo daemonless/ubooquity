@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-31T00:31:03Z",
+  "generated": "2026-11-04T15:35:29Z",
   "image": "ubooquity",
   "tags": {
     "latest-aarch64": {
       "app_version": "3.1.0",
       "arch": "aarch64",
-      "generated": "2026-10-31T00:30:21Z",
+      "generated": "2026-11-04T15:34:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,14 +259,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.0,1"
+            "version": "1.2.1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -436,7 +436,7 @@
               "MIT"
             ],
             "name": "libX11",
-            "version": "1.8.13_1,1"
+            "version": "1.8.14,1"
           },
           {
             "licenses": [
@@ -471,7 +471,7 @@
               "MIT"
             ],
             "name": "libXi",
-            "version": "1.8.3,1"
+            "version": "1.8.4,1"
           },
           {
             "licenses": [
@@ -485,7 +485,7 @@
               "MIT"
             ],
             "name": "libXrender",
-            "version": "0.9.12"
+            "version": "0.9.13"
           },
           {
             "licenses": [
@@ -499,7 +499,7 @@
               "MIT"
             ],
             "name": "libXtst",
-            "version": "1.2.5"
+            "version": "1.2.6"
           },
           {
             "licenses": [
@@ -570,7 +570,7 @@
               "GPLv2"
             ],
             "name": "openjdk17-jre",
-            "version": "17.0.20+8.2"
+            "version": "17.0.21.0.3+1.1"
           },
           {
             "licenses": [
