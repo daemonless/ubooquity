@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T15:35:29Z",
+  "generated": "2026-11-12T23:53:00Z",
   "image": "ubooquity",
   "tags": {
     "latest-aarch64": {
       "app_version": "3.1.0",
       "arch": "aarch64",
-      "generated": "2026-11-04T15:34:40Z",
+      "generated": "2026-11-12T23:52:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -289,7 +289,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
