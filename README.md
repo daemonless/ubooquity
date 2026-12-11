@@ -18,12 +18,8 @@ Free, lightweight home server for your comics and ebooks (EPUB, MOBI, PDF, CBZ, 
 | **Source** | [https://vaemendis.net/ubooquity/](https://vaemendis.net/ubooquity/) |
 | **Website** | [https://vaemendis.net/ubooquity/](https://vaemendis.net/ubooquity/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -125,6 +121,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Ubooquity** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install ubooquity
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -178,6 +182,11 @@ Open `http://<server>:2202` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `2202` | TCP | Library Web UI & OPDS server |
 | `2203` | TCP | Administration Web UI (set the admin password on first visit) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
