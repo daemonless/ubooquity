@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T13:16:32Z",
+  "generated": "2026-12-17T13:52:15Z",
   "image": "ubooquity",
   "tags": {
     "latest-aarch64": {
       "app_version": "3.1.0",
       "arch": "aarch64",
-      "generated": "2026-12-17T13:15:07Z",
+      "generated": "2026-12-17T13:51:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
