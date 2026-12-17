@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T00:25:25Z",
+  "generated": "2026-12-17T13:16:32Z",
   "image": "ubooquity",
   "tags": {
     "latest-aarch64": {
       "app_version": "3.1.0",
       "arch": "aarch64",
-      "generated": "2026-12-12T00:24:10Z",
+      "generated": "2026-12-17T13:15:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -527,7 +527,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
