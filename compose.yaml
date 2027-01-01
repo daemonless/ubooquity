@@ -3,7 +3,7 @@ name: ubooquity
 x-daemonless:
   title: "Ubooquity"
   icon: ":material-book-open-page-variant:"
-  category: "Media Servers"
+  category: "Media & Photos"
   description: "Free, lightweight home server for your comics and ebooks (EPUB, MOBI, PDF, CBZ, CBR) with OPDS support and a web reader."
   upstream_url: "https://vaemendis.net/ubooquity/"
   web_url: "https://vaemendis.net/ubooquity/"
